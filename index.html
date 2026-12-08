@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcf4e8">
+  <meta name="description" content="Roaste Cafe in Sector 16, Rohini. Explore the cafe menu and find directions.">
+  <title>Roaste Cafe | Rohini, New Delhi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Roaste Cafe home"><span class="brand-mark" aria-hidden="true">✳</span> roaste<span class="brand-dot">.</span></a>
+    <button class="nav-toggle" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#home">Overview</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#photos">Photos</a>
+    </nav>
+    <button class="button header-action" data-open="reserve">Reserve a table</button>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> SECTOR 16, ROHINI</p>
+        <h1 id="hero-title"><span>Coffee worth</span><span><em>slowing down</em> for.</span></h1>
+        <p class="intro">Your neighbourhood cafe in Rohini. Drop in for a cup, grab a bite, or bring a friend and settle in.</p>
+        <div class="actions"><a class="button primary" href="#menu">Explore the menu</a><a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roaste+Cafe+H-3%2F105+Sector+16+Rohini+New+Delhi+110089" target="_blank" rel="noopener">Get directions</a></div>
+        <div class="hero-meta"><a href="#reviews"><span class="star">★</span> <strong>4.3</strong> <span>· 6 reviews</span></a><span>₹200–400 per person</span></div>
+      </div>
+      <figure class="hero-photo">
+        <div class="hero-art">
+          <div class="art-orbit" aria-hidden="true"></div>
+          <span class="art-spark art-spark-top" aria-hidden="true">✦</span>
+          <span class="art-spark art-spark-bottom" aria-hidden="true">✧</span>
+          <img src="assets/coffee-hero.png" alt="Illustration of a cappuccino and croissant" fetchpriority="high">
+        </div>
+      </figure>
+      <a href="#about" class="hero-scroll">Scroll to explore <span aria-hidden="true">↓</span></a>
+    </section>
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <figure class="about-photo" data-reveal><img src="assets/latte.jpg" alt="Illustrative photo of a latte in a sage ceramic cup" loading="lazy"><figcaption>Illustrative photo</figcaption></figure>
+      <div class="about-copy" data-reveal>
+        <p class="eyebrow">ROASTE CAFE</p>
+        <h2 id="about-title">Take a minute.<br><em>Make it coffee.</em></h2>
+        <p>Find us in Sector 16, Rohini, for a coffee break or a catch-up with friends.</p>
+        <a class="button dark-outline" href="#visit">Plan your visit</a>
+      </div>
+    </section>
+    <section class="menu section-pad" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading" data-reveal><div><p class="eyebrow">THE MENU</p><h2 id="menu-title">Something to <em>savour.</em></h2></div><p>Prices in Indian rupees.</p></div>
+      <div class="filters" role="group" aria-label="Filter menu by category" data-reveal hidden>
+        <button type="button" aria-controls="menu-items" aria-pressed="true" data-filter="all">All</button>
+        <button type="button" aria-controls="menu-items" aria-pressed="false" data-filter="coffee">Coffee &amp; Tea</button>
+        <button type="button" aria-controls="menu-items" aria-pressed="false" data-filter="pizza">Pizza &amp; Burgers</button>
+        <button type="button" aria-controls="menu-items" aria-pressed="false" data-filter="bites">Bites &amp; Wraps</button>
+        <button type="button" aria-controls="menu-items" aria-pressed="false" data-filter="mains">Pasta, Momos &amp; More</button>
+        <button type="button" aria-controls="menu-items" aria-pressed="false" data-filter="cold">Coolers &amp; Shakes</button>
+        <button type="button" aria-controls="menu-items" aria-pressed="false" data-filter="sweet">Desserts</button>
+        <button type="button" aria-controls="menu-items" aria-pressed="false" data-filter="combos">Combos</button>
+      </div>
+      <p class="sr-only" id="menu-filter-status" role="status"></p>
+      <p class="book-guide" id="book-guide" hidden><span>Tap the left or right side to turn pages</span><span id="book-pages" aria-hidden="true"></span><span class="sr-only">You can also use the left and right arrow keys.</span></p>
+      <div class="menu-grid" id="menu-items">
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-photo">
+            <img src="assets/menu/hot.jpg" alt="Cappuccino with latte art" loading="lazy" decoding="async">
+          </div>
+          <h3>Hot Caffeine Classics</h3>
+          <dl class="menu-items">
+            <div><dt>Ginger Tea</dt><dd>₹39</dd></div>
+            <div><dt>Masala Tea</dt><dd>₹39</dd></div>
+            <div><dt>Green Tea</dt><dd>₹39</dd></div>
+            <div><dt>Black Tea</dt><dd>₹39</dd></div>
+            <div><dt>Espresso Shot</dt><dd>₹49</dd></div>
+            <div><dt>Black Coffee</dt><dd>₹49</dd></div>
+            <div><dt>Classic Latte</dt><dd>₹79</dd></div>
+            <div><dt>Cappuccino</dt><dd>₹79</dd></div>
+            <div><dt>Flat White</dt><dd>₹79</dd></div>
+            <div><dt>Americano</dt><dd>₹79</dd></div>
+            <div><dt>Hazelnut Mocha</dt><dd>₹129</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-photo">
+            <img src="assets/menu/beans.jpg" alt="Roasted coffee beans" loading="lazy" decoding="async">
+          </div>
+          <h3>Signature Coffee Bar</h3>
+          <dl class="menu-items">
+            <div><dt>Iced Latte</dt><dd>₹99</dd></div>
+            <div><dt>Iced Americano</dt><dd>₹99</dd></div>
+            <div><dt>Classic Cold Brew</dt><dd>₹129</dd></div>
+            <div><dt>Vanilla Frappe</dt><dd>₹129</dd></div>
+            <div><dt>Hazelnut Frappe</dt><dd>₹149</dd></div>
+            <div><dt>Choco Rush Frappe</dt><dd>₹149</dd></div>
+            <div><dt>Caramel Cloud Frappe</dt><dd>₹149</dd></div>
+            <div><dt>Oreo Frappe</dt><dd>₹149</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="pizza">
+          <div class="menu-photo">
+            <img src="assets/menu/pizza.jpg" alt="Pizza with melted cheese" loading="lazy" decoding="async">
+          </div>
+          <h3 id="pizza-title">Pizza Mania</h3>
+          <table class="pizza-prices" aria-labelledby="pizza-title">
+            <thead><tr><th scope="col">Pizza</th><th scope="col">Regular</th><th scope="col">Medium</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Margherita Pizza</th><td>₹99</td><td>₹129</td></tr>
+              <tr><th scope="row">Cheese &amp; Corn Pizza</th><td>₹109</td><td>₹169</td></tr>
+              <tr><th scope="row">Paneer Pizza</th><td>₹129</td><td>₹209</td></tr>
+              <tr><th scope="row">Farmhouse Pizza</th><td>₹159</td><td>₹229</td></tr>
+              <tr><th scope="row">Add Cheese Burst</th><td>₹20</td><td>₹20</td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="menu-card" data-category="pizza">
+          <div class="menu-photo">
+            <img src="assets/menu/burger.jpg" alt="Vegetable burger" loading="lazy" decoding="async">
+          </div>
+          <h3>Burger Club</h3>
+          <dl class="menu-items">
+            <div><dt>Aloo Tikki Burger</dt><dd>₹89</dd></div>
+            <div><dt>Crispy Veg Burger</dt><dd>₹99</dd></div>
+            <div><dt>Paneer Burger</dt><dd>₹129</dd></div>
+            <div><dt>Burger + Classic Fries</dt><dd>₹159</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="bites">
+          <div class="menu-photo">
+            <img src="assets/menu/fries.jpg" alt="French fries with dipping sauce" loading="lazy" decoding="async">
+          </div>
+          <h3>Crispy Bites</h3>
+          <dl class="menu-items">
+            <div><dt>Classic French Fries</dt><dd>₹99</dd></div>
+            <div><dt>Peri Peri Fries</dt><dd>₹119</dd></div>
+            <div><dt>Peri Peri Cheese Fries</dt><dd>₹139</dd></div>
+            <div><dt>Cheese Loaded Fries</dt><dd>₹149</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="bites">
+          <div class="menu-photo">
+            <img src="assets/menu/grilled.jpg" alt="Grilled sandwiches" loading="lazy" decoding="async">
+          </div>
+          <h3>Grilled</h3>
+          <dl class="menu-items">
+            <div><dt>Veg Grilled Sandwich</dt><dd>₹129</dd></div>
+            <div><dt>Paneer Tandoori Sandwich</dt><dd>₹129</dd></div>
+            <div><dt>Cheese Corn Sandwich</dt><dd>₹129</dd></div>
+            <div><dt>Pizza Sandwich</dt><dd>₹149</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="bites">
+          <div class="menu-photo">
+            <img src="assets/menu/bread.jpg" alt="Garlic bread with dipping sauce" loading="lazy" decoding="async">
+          </div>
+          <h3>Baked &amp; Sides</h3>
+          <dl class="menu-items">
+            <div><dt>Cheesy Garlic Bread</dt><dd>₹49</dd></div>
+            <div><dt>Cheese Corn Garlic Bread</dt><dd>₹79</dd></div>
+            <div><dt>Cheese Chilly Garlic Bread</dt><dd>₹79</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="bites">
+          <div class="menu-photo">
+            <img src="assets/menu/wrap.jpg" alt="Grilled wrap" loading="lazy" decoding="async">
+          </div>
+          <h3>Wraps</h3>
+          <dl class="menu-items">
+            <div><dt>Aloo Tikki Wrap</dt><dd>₹139</dd></div>
+            <div><dt>Crispy Paneer Wrap</dt><dd>₹169</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="menu-photo">
+            <img src="assets/menu/pasta.jpg" alt="Pasta served in a bowl" loading="lazy" decoding="async">
+          </div>
+          <h3>Pasta Stories</h3>
+          <dl class="menu-items">
+            <div><dt>Red Sauce Pasta</dt><dd>₹169</dd></div>
+            <div><dt>White Sauce Pasta</dt><dd>₹169</dd></div>
+            <div><dt>Pink Sauce Pasta</dt><dd>₹169</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="menu-photo">
+            <img src="assets/menu/momos.jpg" alt="Momos with dipping sauce" loading="lazy" decoding="async">
+          </div>
+          <h3>Momo Mania</h3>
+          <dl class="menu-items">
+            <div><dt>Classic Veg Momos</dt><dd>₹99</dd></div>
+            <div><dt>Paneer Delight Momos</dt><dd>₹119</dd></div>
+            <div><dt>Fried Momos (Veg/Paneer)</dt><dd>₹119</dd></div>
+            <div><dt>Gravy Momos (Veg/Paneer)</dt><dd>₹129</dd></div>
+            <div><dt>Veg Kurkure Momos</dt><dd>₹129</dd></div>
+            <div><dt>Paneer Kurkure Momos</dt><dd>₹139</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="mains">
+          <div class="menu-photo">
+            <img src="assets/menu/asian.jpg" alt="Spring rolls with salad" loading="lazy" decoding="async">
+          </div>
+          <h3>Asian Street Bites</h3>
+          <dl class="menu-items">
+            <div><dt>Plain Masala Maggie</dt><dd>₹79</dd></div>
+            <div><dt>Cheese Maggie</dt><dd>₹99</dd></div>
+            <div><dt>Vegetable Maggie</dt><dd>₹109</dd></div>
+            <div><dt>Veg Noodles</dt><dd>₹129</dd></div>
+            <div><dt>Chilly Potato</dt><dd>₹129</dd></div>
+            <div><dt>Honey Chilly Potato</dt><dd>₹139</dd></div>
+            <div><dt>Veg Fried Rice</dt><dd>₹139</dd></div>
+            <div><dt>Veg Manchurian</dt><dd>₹149</dd></div>
+            <div><dt>Chilly Paneer</dt><dd>₹149</dd></div>
+            <div><dt>Veg Spring Rolls</dt><dd>₹139</dd></div>
+            <div><dt>Gravy Spring Rolls</dt><dd>₹149</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="sweet">
+          <div class="menu-photo">
+            <img src="assets/menu/dessert.jpg" alt="Brownie with ice cream" loading="lazy" decoding="async">
+          </div>
+          <h3>Desserts</h3>
+          <dl class="menu-items">
+            <div><dt>Classic Vanilla Scoop</dt><dd>₹59</dd></div>
+            <div><dt>Belgian Chocolate Scoop</dt><dd>₹59</dd></div>
+            <div><dt>Creamy Butterscotch Scoop</dt><dd>₹59</dd></div>
+            <div><dt>Choco Chip Brownie</dt><dd>₹99</dd></div>
+            <div><dt>Brownie with Ice Cream</dt><dd>₹119</dd></div>
+            <div><dt>Dark Chocolate Brownie</dt><dd>₹129</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="cold">
+          <div class="menu-photo">
+            <img src="assets/menu/cooler.jpg" alt="Mint cooler over ice" loading="lazy" decoding="async">
+          </div>
+          <h3>Refreshers &amp; Coolers</h3>
+          <dl class="menu-items">
+            <div><dt>Virgin Mint Mojito</dt><dd>₹79</dd></div>
+            <div><dt>Blueberry Mojito</dt><dd>₹79</dd></div>
+            <div><dt>Green Apple Mojito</dt><dd>₹79</dd></div>
+            <div><dt>Kala Khatta Mojito</dt><dd>₹79</dd></div>
+            <div><dt>Black Currant Mojito</dt><dd>₹79</dd></div>
+            <div><dt>Rose Mojito</dt><dd>₹79</dd></div>
+            <div><dt>Strawberry Cooler</dt><dd>₹109</dd></div>
+            <div><dt>Blur Lagoon Cooler</dt><dd>₹129</dd></div>
+            <div><dt>Peach Iced Tea</dt><dd>₹149</dd></div>
+            <div><dt>Coke / Thums Up / Limca etc.</dt><dd>MRP</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="cold">
+          <div class="menu-photo">
+            <img src="assets/menu/shakes.jpg" alt="Two topped milkshakes" loading="lazy" decoding="async">
+          </div>
+          <h3>Shakes</h3>
+          <dl class="menu-items">
+            <div><dt>Vanilla Velvet Shake</dt><dd>₹129</dd></div>
+            <div><dt>Strawberry Bliss Shake</dt><dd>₹139</dd></div>
+            <div><dt>Oreo Crumble Shake</dt><dd>₹149</dd></div>
+            <div><dt>Nutella Shake</dt><dd>₹149</dd></div>
+            <div><dt>KitKat Shake</dt><dd>₹149</dd></div>
+            <div><dt>Brownie Blast Shake</dt><dd>₹149</dd></div>
+            <div><dt>Mango Shake</dt><dd>₹149</dd></div>
+            <div><dt>Lotus Biscoff Shake</dt><dd>₹169</dd></div>
+            <div><dt>Add Vanilla Ice Cream</dt><dd>₹35</dd></div>
+            <div><dt>Add Chocolate Ice Cream</dt><dd>₹35</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="combos">
+          <div class="menu-photo menu-photo-pair" role="img" aria-label="Cappuccino and grilled sandwich">
+            <img src="assets/menu/hot.jpg" alt="" loading="lazy" decoding="async">
+            <img src="assets/menu/grilled.jpg" alt="" loading="lazy" decoding="async">
+          </div>
+          <h3>Couple Combos</h3>
+          <dl class="menu-items">
+            <div><dt>Coffee Date</dt><dd>₹399</dd><dd class="combo-details">2 cappuccinos · 1 veg grilled sandwich</dd></div>
+            <div><dt>Date Combo</dt><dd>₹499</dd><dd class="combo-details">2 cold coffees · 1 regular pizza of choice · 1 peri peri fries</dd></div>
+            <div><dt>Evening Date</dt><dd>₹699</dd><dd class="combo-details">2 thick shakes · 1 regular pizza of choice · 1 garlic bread</dd></div>
+            <div><dt>Date Night Combo</dt><dd>₹799</dd><dd class="combo-details">2 cappuccinos or cold coffees · 1 regular pizza of choice · 1 pasta of choice · 1 brownie with ice cream scoop</dd></div>
+          </dl>
+        </article>
+        <article class="menu-card" data-category="combos">
+          <div class="menu-photo menu-photo-pair" role="img" aria-label="Pizza and fries">
+            <img src="assets/menu/pizza.jpg" alt="" loading="lazy" decoding="async">
+            <img src="assets/menu/fries.jpg" alt="" loading="lazy" decoding="async">
+          </div>
+          <h3>Group Combos</h3>
+          <dl class="menu-items">
+            <div><dt>Friends Hangout</dt><dd>₹599</dd><dd class="combo-details">1 regular pizza of choice · 1 loaded cheese fries · 2 cooler drinks</dd></div>
+            <div><dt>Friends Party</dt><dd>₹899</dd><dd class="combo-details">2 regular pizzas of choice · 1 veg noodles · 2 peri peri fries · 4 mojitos</dd></div>
+            <div><dt>Burger Combo</dt><dd>₹699</dd><dd class="combo-details">2 burgers (veg or paneer) · 2 loaded cheese fries · 2 mojitos</dd></div>
+            <div><dt>Ultimate Café Feast</dt><dd>₹1,199</dd><dd class="combo-details">2 pastas of choice · 1 medium pizza of choice · 2 loaded cheese fries · 4 mojitos or cooler drinks</dd></div>
+          </dl>
+        </article>
+      </div>
+      <button class="button dark-outline order" data-open="order">Order online</button>
+    </section>
+    <section class="reviews section-pad" id="reviews" aria-labelledby="reviews-title">
+      <div data-reveal><p class="eyebrow">REVIEWS</p><h2 id="reviews-title">What guests say</h2></div>
+      <div class="rating" data-reveal><strong>4.3<span>/5</span></strong><p><span class="star" aria-hidden="true">★</span> Based on 6 reviews</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Roaste+Cafe+H-3%2F105+Sector+16+Rohini+New+Delhi" target="_blank" rel="noopener">Read reviews on Google Maps</a></div>
+    </section>
+    <section class="gallery section-pad" id="photos" aria-labelledby="gallery-title">
+      <div class="section-heading" data-reveal><div><p class="eyebrow">GALLERY</p><h2 id="gallery-title">A look at <em>Roaste.</em></h2></div><p>Illustrative photos for this preview.</p></div>
+      <div class="gallery-grid" data-reveal>
+        <button class="gallery-image gallery-latte" data-photo="latte" aria-label="Enlarge latte photo"></button>
+        <button class="gallery-image food-image coffee" data-photo="coffee" aria-label="Enlarge iced latte photo"></button>
+        <button class="gallery-image food-image bites" data-photo="bites" aria-label="Enlarge sandwich photo"></button>
+        <button class="gallery-image food-image sweet" data-photo="sweet" aria-label="Enlarge brownie photo"></button>
+      </div>
+    </section>
+    <section class="visit section-pad" id="visit" aria-labelledby="visit-title">
+      <div data-reveal><p class="eyebrow">VISIT US</p><h2 id="visit-title">See you <em>in Rohini.</em></h2></div>
+      <div class="visit-details" data-reveal>
+        <address>H-3/105, H-3 Sector 16, Rohini<br>New Delhi, Delhi 110089</address>
+        <p>Listed closing time · 11:30 PM</p>
+        <a href="tel:+918130394231">081303 94231</a>
+        <div class="actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roaste+Cafe+H-3%2F105+Sector+16+Rohini+New+Delhi+110089" target="_blank" rel="noopener">Get directions</a><button class="button outline" data-open="reserve">Reserve a table</button></div>
+        <div class="visit-tools" hidden><button id="save-cafe" aria-pressed="false">Save cafe</button><button id="share-cafe">Share location</button></div>
+        <p id="visit-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span> roaste<span class="brand-dot">.</span></a><p>Roaste Cafe · Rohini, New Delhi</p><a href="tel:+918130394231">Call the cafe</a></footer>
+  <dialog id="action-dialog" aria-labelledby="dialog-title">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <h2 id="dialog-title"></h2><p id="dialog-text"></p><a class="button primary" href="tel:+918130394231">Call Roaste Cafe</a>
+    <a class="button dark-outline" id="share-map" href="https://www.google.com/maps/search/?api=1&amp;query=Roaste+Cafe+H-3%2F105+Sector+16+Rohini+New+Delhi" target="_blank" rel="noopener" hidden>Open Google Maps</a>
+  </dialog>
+  <dialog id="photo-dialog" aria-labelledby="photo-title">
+    <form method="dialog"><button class="close" aria-label="Close photo">×</button></form>
+    <h2 id="photo-title" class="sr-only">Photo preview</h2><div id="expanded-photo" role="img"></div>
+  </dialog>
+</body>
+</html>
